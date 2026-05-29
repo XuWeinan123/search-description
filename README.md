@@ -1,36 +1,15 @@
-Below are the steps to get your widget running. You can also find instructions at:
+# Search Description Widget
 
-https://www.figma.com/widget-docs/setup-guide/
+这是一个已发布的 Figma 画布小组件（Widget），允许用户快速搜索、筛选并展示关联的描述信息，提高团队协作效率与文档可读性。
 
-This widget template uses TypeScript and NPM, two standard tools in creating JavaScript applications.
+## 功能特点
 
-First, download Node.js which comes with NPM. This will allow you to install TypeScript and other
-libraries. You can find the download link here:
+- **全局搜索**：在 Figma 画布上提供轻量级的描述搜索入口。
+- **即时显示**：选中目标后，可快速查阅或高亮相关的说明描述。
 
-https://nodejs.org/en/download/
+## 快速上手
 
-Next, install TypeScript, esbuild and the latest type definitions by running:
-
-npm install
-
-If you are familiar with JavaScript, TypeScript will look very familiar. In fact, valid JavaScript code
-is already valid Typescript code.
-
-TypeScript adds type annotations to variables. This allows code editors such as Visual Studio Code
-to provide information about the Figma API while you are writing code, as well as help catch bugs
-you previously didn't notice.
-
-For more information, visit https://www.typescriptlang.org/
-
-Using TypeScript requires a compiler to convert TypeScript (widget-src/code.tsx) into JavaScript (dist/code.js)
-for the browser to run. We use esbuild to do this for us.
-
-We recommend writing TypeScript code using Visual Studio code:
-
-1. Download Visual Studio Code if you haven't already: https://code.visualstudio.com/.
-2. Open this directory in Visual Studio Code.
-3. Compile TypeScript to JavaScript: Run the "Terminal > Run Build Task..." menu item,
-   then select "npm: watch". You will have to do this again every time
-   you reopen Visual Studio Code.
-
-That's it! Visual Studio Code will regenerate the JavaScript file every time you save.
+1. 克隆本仓库代码。
+2. 在终端运行 `npm install` 安装所有编译依赖。
+3. 运行 `npm run build` 或 `npm run dev` 启动开发/编译服务。
+4. 在 Figma/FigJam 中，通过 `Development` 导入并添加该 Widget 即可。
