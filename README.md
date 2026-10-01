@@ -10,6 +10,6 @@
 ## 快速上手
 
 1. 克隆本仓库代码。
-2. 在终端运行 `npm install` 安装所有编译依赖。
-3. 运行 `npm run build` 或 `npm run dev` 启动开发/编译服务。
-4. 在 Figma/FigJam 中，通过 `Development` 导入并添加该 Widget 即可。
+2. 在终端运行 `npm ci` 安装所有编译依赖。
+3. 运行 `npm run build` 生成 `dist/code.js`；开发时运行 `npm run watch`，在源文件变化后自动重新编译。
+4. 在 Figma 中，通过 `Development` 导入本仓库的 `manifest.json`，即可添加并使用该 Widget。
